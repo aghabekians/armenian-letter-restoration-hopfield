@@ -5,7 +5,7 @@ A discrete Hopfield network implemented from scratch with NumPy to recover corru
 The network stores six hand-designed 12 × 12 binary glyphs (Ա, Գ, Շ, Ո, Փ, Ք) and attempts to reconstruct them from randomly flipped pixels. The experiment explores how the amount of noise affects exact recovery and how network energy changes during restoration.
 
 <p align="center">
-  <img width="1248" height="1680" alt="Six Armenian letter patterns before corruption, after corruption with 20 percent noise, and after Hopfield restoration src="https://github.com/user-attachments/assets/f0092e81-d5eb-4d80-a968-19bcb724116c" />
+  <img src="results/letter_restoration.png" alt="Six Armenian letter patterns before corruption, after corruption with 20 percent noise, and after Hopfield restoration" width="550">
 </p>
 
 
