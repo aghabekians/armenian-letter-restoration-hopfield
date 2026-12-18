@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "demo_noise_percent": 20,
+  "noise_levels_percent": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40,
+    50
+  ],
+  "trials_per_letter": 100,
+  "number_of_patterns": 6,
+  "image_shape": [
+    12,
+    12
+  ],
+  "update_order": "sequential",
+  "numpy_version": "2.3.5",
+  "matplotlib_version": "3.10.8"
+}
